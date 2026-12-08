@@ -169,6 +169,10 @@
         <img src="https://skillicons.dev/icons?i=linux" alt="Linux icon" width="65" height="65" />
         <br>Linux
       </td>
+      <td align="center" width="120">
+        <img src="https://skillicons.dev/icons?i=git" alt="Git icon" width="65" height="65" />
+        <br>Git
+      </td>
     </tr>
   </table>
 </div>
