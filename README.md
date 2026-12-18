@@ -28,7 +28,7 @@
 
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=quiiks&style=for-the-badge&color=223b67" alt="GitHub Profile Views">
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github-star-counter.workers.dev%2Fuser%2Fquiiks&query=%24.stars&style=for-the-badge&label=STARS&color=223b67">
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhayano.eu%2Fgithub-stars.json&query=%24.stars&style=for-the-badge&label=STARS&color=223b67">
   <a href=""><img src="https://img.shields.io/github/followers/quiiks?color=223b67&style=for-the-badge" alt="quiiks"/></a>
 </div>
 
